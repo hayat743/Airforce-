@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mock Test Portal</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mock Test Portal</h1>
+    <p>Practice 5 Sample Tests for Free!</p>
+  </header>
+
+  <main>
+    <section id="test-selection">
+      <h2>Select a Test</h2>
+      <div class="tests">
+        <button onclick="startTest(0)">Test 1</button>
+        <button onclick="startTest(1)">Test 2</button>
+        <button onclick="startTest(2)">Test 3</button>
+        <button onclick="startTest(3)">Test 4</button>
+        <button onclick="startTest(4)">Test 5</button>
+      </div>
+    </section>
+
+    <section id="quiz-section" class="hidden">
+      <h2 id="quiz-title">Quiz</h2>
+      <div id="question-container"></div>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </section>
+
+    <section id="result-section" class="hidden">
+      <h2>Your Score</h2>
+      <p id="score"></p>
+      <button onclick="restart()">Try Another Test</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Shuaib | Free Mock Test Portal</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
